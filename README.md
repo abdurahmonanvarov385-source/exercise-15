@@ -1,1 +1,2 @@
-# exercise-15
+Anvarov Abdurahmon
+102-guruh
